@@ -10,6 +10,13 @@ The line (196 characters; the gate allows 1-240 UTF-8 characters):
   by Sunday; if no booking in 2 days, cut to $20 and demo one
   headlight free.
 
+Why this plan: the field is dominated by car washes, thrift flips
+and lemonade stands, and almost no entry states what happens when
+the first attempt fails. This line itemizes the $25 split ($18 kit
++ $7 flyers), names a standard $30-per-car rate, starts Monday,
+and carries an explicit fallback (cut to $20 and demo one
+headlight free) so the plan survives two quiet days.
+
 Standard library only. Deterministic: two runs write identical
 bytes. No network access.
 """
